@@ -1,0 +1,56 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="800" height="600" fill="white"/>
+  
+  <!-- Tail -->
+  <path d="M 280 400 Q 200 350, 180 280" stroke="#FF69B4" stroke-width="20" fill="none" stroke-linecap="round"/>
+  
+  <!-- Body -->
+  <ellipse cx="400" cy="400" rx="120" ry="80" fill="#FFB6C1" stroke="#FF69B4" stroke-width="2"/>
+  
+  <!-- Front legs -->
+  <ellipse cx="340" cy="460" rx="20" ry="60" fill="#FFB6C1" stroke="#FF69B4" stroke-width="2"/>
+  <ellipse cx="460" cy="460" rx="20" ry="60" fill="#FFB6C1" stroke="#FF69B4" stroke-width="2"/>
+  
+  <!-- Head -->
+  <circle cx="400" cy="250" r="100" fill="#FFB6C1" stroke="#FF69B4" stroke-width="2"/>
+  
+  <!-- Left ear -->
+  <polygon points="320,180 300,110 350,180" fill="#FFB6C1" stroke="#FF69B4" stroke-width="2"/>
+  <polygon points="325,180 310,130 345,180" fill="#FF69B4"/>
+  
+  <!-- Right ear -->
+  <polygon points="480,180 500,110 450,180" fill="#FFB6C1" stroke="#FF69B4" stroke-width="2"/>
+  <polygon points="475,180 490,130 455,180" fill="#FF69B4"/>
+  
+  <!-- Left eye -->
+  <ellipse cx="365" cy="235" rx="15" ry="20" fill="white" stroke="black" stroke-width="2"/>
+  <circle cx="365" cy="240" r="8" fill="black"/>
+  <circle cx="368" cy="236" r="3" fill="white"/>
+  
+  <!-- Right eye -->
+  <ellipse cx="435" cy="235" rx="15" ry="20" fill="white" stroke="black" stroke-width="2"/>
+  <circle cx="435" cy="240" r="8" fill="black"/>
+  <circle cx="438" cy="236" r="3" fill="white"/>
+  
+  <!-- Nose -->
+  <polygon points="390,270 410,270 400,285" fill="#FF1493"/>
+  
+  <!-- Mouth -->
+  <path d="M 375 280 Q 385 295, 400 285" stroke="black" stroke-width="2" fill="none"/>
+  <path d="M 400 285 Q 415 295, 425 280" stroke="black" stroke-width="2" fill="none"/>
+  
+  <!-- Left whiskers -->
+  <line x1="340" y1="265" x2="280" y2="255" stroke="black" stroke-width="2"/>
+  <line x1="340" y1="270" x2="280" y2="270" stroke="black" stroke-width="2"/>
+  <line x1="340" y1="275" x2="280" y2="285" stroke="black" stroke-width="2"/>
+  
+  <!-- Right whiskers -->
+  <line x1="460" y1="265" x2="520" y2="255" stroke="black" stroke-width="2"/>
+  <line x1="460" y1="270" x2="520" y2="270" stroke="black" stroke-width="2"/>
+  <line x1="460" y1="275" x2="520" y2="285" stroke="black" stroke-width="2"/>
+  
+  <!-- Cute details - cheek blush -->
+  <ellipse cx="330" cy="280" rx="20" ry="12" fill="#FFB6C1" opacity="0.6"/>
+  <ellipse cx="470" cy="280" rx="20" ry="12" fill="#FFB6C1" opacity="0.6"/>
+</svg>
